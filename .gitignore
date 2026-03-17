@@ -1,0 +1,9 @@
+node_modules/
+.next/
+__pycache__/
+venv/
+uploads/
+*.pyc
+.env
+.DS_Store
+backend/app/data/sessions.json

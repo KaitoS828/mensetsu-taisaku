@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langchain-google-genai
+python-multipart
+python-dotenv
+aiofiles
+beautifulsoup4
+httpx
+pydantic
+PyPDF2
